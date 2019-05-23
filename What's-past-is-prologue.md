@@ -13,7 +13,7 @@
 * Melted hole in one of the ebay projectors while trying to aim them in a desperate attempt to make them throw enough light to not be a liability.  
 * Melted a hole in the other doing the same.  
 * Took off ebay projectors. (verdict: Not worth it)  
-* Replaced spark plugs, overtorqued one, helicoiled it, helicoil came out with spark plug, put helicoil back in with spark plug and thread locker. Last spark plug in that cylinder ...  
+* Replaced spark plugs, overtorqued one, helicoiled it, helicoil came out with spark plug, put helicoil back in with spark plug and thread locker. Last spark plug that's ever going into that cylinder ...  
 * Bought 99+ Depo crystal headlights, a red 98+ OBS grille. Grabbed a red scooped hood for a killer deal.  
 * Took out the 17mm WRX rear sway bar. (verdict: this is what the car should have had stock)  
 * Put in a Whiteline 22mm adjustable rear sway bar (verdict: aaaah, yisss) and Audi end links.  
